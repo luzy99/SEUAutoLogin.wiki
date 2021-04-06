@@ -1,1 +1,1 @@
-Welcome to the SEUAutoLogin wiki!
+Welcome to the SEUAutoLogin wiki!！
